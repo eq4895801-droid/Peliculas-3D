@@ -1,0 +1,6 @@
+{
+  "name": "El Viaje de Mamá Pata",
+  "description": "Película animada en 3D sobre una mamá pata y sus 8 patitos en un viaje lleno de aventuras hasta la laguna.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
